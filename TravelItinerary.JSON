@@ -1,0 +1,73 @@
+{
+  "tripName": "Summer Vacation",
+  "traveler": {
+    "name": "Jack",
+    "contact": {
+      "email": "jack@gmail.com",
+      "phone": "9035621475"
+    }
+  },
+  "destinations": [
+    {
+      "location": "Paris",
+      "transporation":
+      {
+        "mode":"flight",
+        "cost": "$600"
+      },
+      "arrivalDate": "2026-04-22",
+      "departureDate": "2026-04-25",
+      "activities": [
+        {
+          "title": "Exploring new places",
+          "time": "10:00 AM to 12:00 PM"
+        },
+        {
+          "title": "Sun-set View",
+          "time": "7:00 PM"
+        }
+      ]
+    },
+    {
+      "location": "Hawaii",
+       "transporation":
+      {
+        "mode":"flight",
+        "cost": "$800"
+      },
+      "arrivalDate": "2026-07-25",
+      "departureDate": "2026-07-28",
+      "activities": [
+        {
+          "title": "Hiking",
+          "time": "12:00 PM"
+        },
+        {
+          "title": "Beach Walk",
+          "time": "5:00 PM"
+        }
+      ]
+    },
+    {
+      "location": "Singapore",
+       "transporation":
+      {
+        "mode":"flight",
+        "cost": "$800"
+      },
+      "arrivalDate": "2026-08-15",
+      "departureDate": "2026-08-18",
+      "activities": [
+        {
+          "title": "City Tour",
+          "time": "10:00 AM"
+        },
+        {
+          "title": "Night Safari",
+          "time": "7:30 PM"
+        }
+      ]
+    }
+  ]
+}
+
