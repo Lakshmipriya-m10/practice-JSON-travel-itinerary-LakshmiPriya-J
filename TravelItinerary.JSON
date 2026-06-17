@@ -10,11 +10,7 @@
   "destinations": [
     {
       "location": "Paris",
-      "transporation":
-      {
-        "mode":"flight",
-        "cost": "$600"
-      },
+     
       "arrivalDate": "2026-04-22",
       "departureDate": "2026-04-25",
       "activities": [
@@ -30,11 +26,7 @@
     },
     {
       "location": "Hawaii",
-       "transporation":
-      {
-        "mode":"flight",
-        "cost": "$800"
-      },
+      
       "arrivalDate": "2026-07-25",
       "departureDate": "2026-07-28",
       "activities": [
@@ -50,11 +42,7 @@
     },
     {
       "location": "Singapore",
-       "transporation":
-      {
-        "mode":"flight",
-        "cost": "$800"
-      },
+      
       "arrivalDate": "2026-08-15",
       "departureDate": "2026-08-18",
       "activities": [
